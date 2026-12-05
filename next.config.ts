@@ -9,7 +9,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/",
-        destination: "https://xweet.in/bg",
+        destination: "https://xweet.in/bg-remover",
         permanent: true,
       },
       {
