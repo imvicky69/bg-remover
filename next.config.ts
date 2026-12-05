@@ -5,6 +5,20 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  async redirects() {
+    return [
+      {
+        source: "/",
+        destination: "https://xweet.in/bg",
+        permanent: true,
+      },
+      {
+        source: "/passport",
+        destination: "https://xweet.in/passport",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
